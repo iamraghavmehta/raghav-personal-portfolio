@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raghav Mehta | Engineer, Creator & Musician</title>
+  <meta name="description" content="Personal portfolio of Raghav Mehta — Computer Science Engineering student, digital creator, musician, and aspiring tech entrepreneur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="theme-dark">
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="brand">RM<span class="dot">.</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Engineering</a>
+        <a href="#creative" class="nav-link">Music & Content</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle visual theme">&#9788;</button>
+        <a href="#contact" class="btn btn-outline btn-sm">Get in Touch</a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero-section" id="hero">
+    <div class="container hero-layout">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="pulse-indicator"></span>
+          <span>Available for Engineering Collaborations</span>
+        </div>
+        <h1 class="hero-title">
+          Engineering systems.<br />
+          Composing sounds.<br />
+          <span class="gradient-text">Building products.</span>
+        </h1>
+        <p class="hero-bio">
+          I am <strong>Raghav Mehta</strong> — a Computer Science Engineering student bridging low-level systems programming, full-stack product craftsmanship, indie music composition, and digital storytelling.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Featured Works &darr;</a>
+          <a href="https://github.com/iamraghavmehta" target="_blank" rel="noreferrer" class="btn btn-secondary">GitHub Profile &rarr;</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="code-art-card">
+          <div class="code-header">
+            <span class="dot-btn red"></span>
+            <span class="dot-btn yellow"></span>
+            <span class="dot-btn green"></span>
+            <span class="code-title">raghav_core.c</span>
+          </div>
+          <pre class="code-body"><code>typedef struct {
+    char name[30];
+    char role[50];
+    char passions[4][30];
+    int yearOfStudy;
+} Engineer;
+
+Engineer raghav = {
+    .name = "Raghav Mehta",
+    .role = "CS Engineering Student",
+    .passions = {
+        "Systems Programming",
+        "Modern Web Dev",
+        "Music Production",
+        "Tech Entrepreneurship"
+    },
+    .yearOfStudy = 2026
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 &bull; Background</span>
+        <h2 class="section-title">Bridging Technical Rigor & Creative Flow</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card lead-card">
+          <p class="lead-text">
+            I believe that great software is as much an art form as it is an analytical science. My engineering foundation is built on <strong>standard C systems architecture</strong>, deep algorithmic discipline, and thoughtful full-stack user experiences.
+          </p>
+          <p class="sub-text">
+            When I am not writing modular code or designing micro-interactions, I am in the audio studio scoring melodies, producing soundscapes, or creating content breaking down technical concepts for aspiring developers.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-label">Discipline</span>
+              <span class="meta-val">B.Tech in Computer Science</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Institution</span>
+              <span class="meta-val">[Engineering University Placeholder]</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Focus Areas</span>
+              <span class="meta-val">Systems, UI Architecture, Product</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats-column">
+          <div class="highlight-box">
+            <span class="highlight-num">6+</span>
+            <span class="highlight-title">Production Repositories</span>
+            <p>From low-level C memory models to modern client-side financial engines.</p>
+          </div>
+          <div class="highlight-box">
+            <span class="highlight-num">C99</span>
+            <span class="highlight-title">Systems Programming</span>
+            <p>Mastery of pointers, dynamic memory, file serialization, and modular headers.</p>
+          </div>
+          <div class="highlight-box">
+            <span class="highlight-num">DAW</span>
+            <span class="highlight-title">Audio & Composition</span>
+            <p>Synthesizer architecture, melodic arrangement, and audio engineering.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Technologies -->
+  <section class="section bg-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 &bull; Capabilities</span>
+        <h2 class="section-title">Technical Toolchain & Proficiencies</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-group card">
+          <div class="skill-icon">&#9881;</div>
+          <h3>Systems & C Programming</h3>
+          <p>Modular software design, memory allocation, multi-file builds, pointer manipulation, and binary file persistence.</p>
+          <div class="tag-cloud">
+            <span class="tag">Standard C (C99)</span>
+            <span class="tag">GCC / MinGW</span>
+            <span class="tag">Structures & Pointers</span>
+            <span class="tag">File I/O</span>
+            <span class="tag">Makefiles</span>
+          </div>
+        </div>
+
+        <div class="skill-group card">
+          <div class="skill-icon">&#9783;</div>
+          <h3>Modern Web Architecture</h3>
+          <p>Semantic HTML5, advanced CSS3 grid and typography systems, and high-performance vanilla JavaScript DOM engines.</p>
+          <div class="tag-cloud">
+            <span class="tag">Vanilla JavaScript (ES6+)</span>
+            <span class="tag">CSS Grid & Flexbox</span>
+            <span class="tag">HTML5 APIs</span>
+            <span class="tag">LocalStorage</span>
+            <span class="tag">Responsive UI/UX</span>
+          </div>
+        </div>
+
+        <div class="skill-group card">
+          <div class="skill-icon">&#9835;</div>
+          <h3>Creative Audio & Content</h3>
+          <p>Digital audio workstation composition, sound design, visual storytelling, and technical educational narratives.</p>
+          <div class="tag-cloud">
+            <span class="tag">Audio Synthesis</span>
+            <span class="tag">Music Composition</span>
+            <span class="tag">Video Production</span>
+            <span class="tag">Technical Writing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 &bull; Portfolio Works</span>
+        <h2 class="section-title">Selected Engineering Projects</h2>
+      </div>
+
+      <div class="projects-showcase">
+        <!-- Project 1 -->
+        <article class="project-card card">
+          <div class="project-info">
+            <div class="project-category">C Systems &bull; Algorithmics</div>
+            <h3 class="project-title">WattWise — Electricity Bill Generator</h3>
+            <p class="project-desc">
+              Modular C tariff computation engine implementing progressive tiered energy slabs, commercial surcharges, state excise calculations, and interactive ANSI invoices.
+            </p>
+            <div class="project-tags">
+              <span class="tag">C99</span>
+              <span class="tag">Modular Headers</span>
+              <span class="tag">Input Sanitization</span>
+              <span class="tag">Interactive Web Mirror</span>
+            </div>
+            <div class="project-links">
+              <a href="https://iamraghavmehta.github.io/wattwise-electricity-bill-generator/" target="_blank" rel="noreferrer" class="btn btn-sm btn-primary">Live Web Simulator &rarr;</a>
+              <a href="https://github.com/iamraghavmehta/wattwise-electricity-bill-generator" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline">C Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card card">
+          <div class="project-info">
+            <div class="project-category">C Programming &bull; File Persistence</div>
+            <h3 class="project-title">Shelf — Library Management System</h3>
+            <p class="project-desc">
+              Structured catalog database with binary record persistence, borrower circulation workflows, duplicate ID prevention, and audit logging.
+            </p>
+            <div class="project-tags">
+              <span class="tag">C Structures</span>
+              <span class="tag">Binary File I/O</span>
+              <span class="tag">Inventory Controls</span>
+              <span class="tag">Web Dashboard</span>
+            </div>
+            <div class="project-links">
+              <a href="https://iamraghavmehta.github.io/shelf-library-management-system/" target="_blank" rel="noreferrer" class="btn btn-sm btn-primary">Live Web Simulator &rarr;</a>
+              <a href="https://github.com/iamraghavmehta/shelf-library-management-system" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline">C Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card card">
+          <div class="project-info">
+            <div class="project-category">Game Engineering &bull; 2D Arrays</div>
+            <h3 class="project-title">GridLock — Tic-Tac-Toe Game Engine</h3>
+            <p class="project-desc">
+              A high-precision matrix game engine in C featuring coordinate vector evaluation, collision validation, score session tracking, and interactive web arena.
+            </p>
+            <div class="project-tags">
+              <span class="tag">2D Arrays</span>
+              <span class="tag">Matrix Algorithms</span>
+              <span class="tag">Bot Logic</span>
+              <span class="tag">Web Playable</span>
+            </div>
+            <div class="project-links">
+              <a href="https://iamraghavmehta.github.io/gridlock-tic-tac-toe-c/" target="_blank" rel="noreferrer" class="btn btn-sm btn-primary">Play Online Arena &rarr;</a>
+              <a href="https://github.com/iamraghavmehta/gridlock-tic-tac-toe-c" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline">C Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card card">
+          <div class="project-info">
+            <div class="project-category">Fintech Web Application &bull; Vanilla JS</div>
+            <h3 class="project-title">Ledger — Personal Expense Tracker</h3>
+            <p class="project-desc">
+              An emerald-themed financial dashboard with category breakdowns, monthly cash-flow summaries, interactive SVG charts, and LocalStorage persistence.
+            </p>
+            <div class="project-tags">
+              <span class="tag">Vanilla JS</span>
+              <span class="tag">SVG Donut Charts</span>
+              <span class="tag">Financial Analytics</span>
+              <span class="tag">LocalStorage</span>
+            </div>
+            <div class="project-links">
+              <a href="https://iamraghavmehta.github.io/ledger-expense-tracker/" target="_blank" rel="noreferrer" class="btn btn-sm btn-primary">Launch Dashboard &rarr;</a>
+              <a href="https://github.com/iamraghavmehta/ledger-expense-tracker" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card card">
+          <div class="project-info">
+            <div class="project-category">Travel Product &bull; Editorial Design</div>
+            <h3 class="project-title">Elsewhere — Travel Booking Platform</h3>
+            <p class="project-desc">
+              Cinematic travel exploration platform featuring curated destinations (Manali, Kashmir, Bali, Switzerland), tiered package reservations, and booking confirmation modals.
+            </p>
+            <div class="project-tags">
+              <span class="tag">HTML5 / CSS3</span>
+              <span class="tag">Modal System</span>
+              <span class="tag">Form Validation</span>
+              <span class="tag">Responsive Design</span>
+            </div>
+            <div class="project-links">
+              <a href="https://iamraghavmehta.github.io/elsewhere-travel-booking-demo/" target="_blank" rel="noreferrer" class="btn btn-sm btn-primary">Explore Platform &rarr;</a>
+              <a href="https://github.com/iamraghavmehta/elsewhere-travel-booking-demo" target="_blank" rel="noreferrer" class="btn btn-sm btn-outline">Source Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative Interests & Music & Content Creation -->
+  <section class="section bg-alt" id="creative">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 &bull; Creative Output</span>
+        <h2 class="section-title">Music Composition & Digital Media</h2>
+      </div>
+
+      <div class="creative-grid">
+        <!-- Audio Card -->
+        <div class="card creative-card">
+          <div class="card-icon">&#127911;</div>
+          <h3>Sonic Exploration & Audio Engineering</h3>
+          <p class="card-text">
+            Music production is my sanctuary for algorithmic expression. I produce ambient electronic music, lo-fi beats, and piano soundscapes using analog emulators and digital audio workstations.
+          </p>
+          <div class="audio-demo-player">
+            <div class="player-header">
+              <span class="song-title">&#9658; Ambient Horizon (Synthesizer Sketch)</span>
+              <span class="badge-mini">Original Track</span>
+            </div>
+            <div class="waveform-mock">
+              <span class="bar" style="height:40%"></span>
+              <span class="bar" style="height:70%"></span>
+              <span class="bar" style="height:90%"></span>
+              <span class="bar" style="height:60%"></span>
+              <span class="bar" style="height:85%"></span>
+              <span class="bar" style="height:100%"></span>
+              <span class="bar" style="height:75%"></span>
+              <span class="bar" style="height:50%"></span>
+              <span class="bar" style="height:80%"></span>
+              <span class="bar" style="height:65%"></span>
+              <span class="bar" style="height:45%"></span>
+            </div>
+            <div class="player-controls">
+              <button id="audioPlayBtn" class="btn btn-sm btn-primary">&#9658; Play Sample Chords</button>
+              <span id="audioStatus" class="audio-status">Synthesized WebAudio oscillator ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Card -->
+        <div class="card creative-card">
+          <div class="card-icon">&#127916;</div>
+          <h3>Content Creation & Tech Writing</h3>
+          <p class="card-text">
+            Breaking down computer engineering concepts into clean, accessible narratives. I document my journey across software architecture, student hackathons, and product experiments.
+          </p>
+          <div class="content-items">
+            <div class="content-item">
+              <span class="content-type">Video / Breakdown</span>
+              <h4>"Why Every Software Engineer Should Build in Pure C First"</h4>
+              <p>An editorial walkthrough of memory models, cache locality, and pointers.</p>
+            </div>
+            <div class="content-item">
+              <span class="content-type">Article / Design</span>
+              <h4>"The Art of the Minimalist Terminal Aesthetic"</h4>
+              <p>Designing developer-first interfaces with deliberate typography and contrast.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 &bull; Inquiries</span>
+        <h2 class="section-title">Start a Conversation</h2>
+        <p class="subtitle">Whether discussing systems engineering, startup ideas, music production, or potential roles.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info card">
+          <h3>Direct Channels</h3>
+          <p>Feel free to reach out via email or connect across developer networks.</p>
+          
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email:</span>
+              <a href="mailto:raghav941mehta@gmail.com" class="contact-value">raghav941mehta@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">GitHub:</span>
+              <a href="https://github.com/iamraghavmehta" target="_blank" rel="noreferrer" class="contact-value">github.com/iamraghavmehta</a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn:</span>
+              <span class="contact-value">[linkedin.com/in/raghav-mehta-placeholder]</span>
+            </li>
+            <li>
+              <span class="contact-label">Location:</span>
+              <span class="contact-value">India &bull; Available for Remote Opportunities</span>
+            </li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="contact-form card">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" placeholder="e.g. Alex Morgan" required />
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" placeholder="e.g. alex@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message or Project Inquiry</label>
+            <textarea id="contactMessage" rows="4" placeholder="Tell me about what you are building or collaborating on..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <div id="contactToast" class="form-toast" style="display:none;"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <div class="brand">RM<span class="dot">.</span></div>
+        <p>&copy; 2026 Raghav Mehta. Designed with clean engineering and typography.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Back to Top &uarr;</a>
+        <a href="https://github.com/iamraghavmehta" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
